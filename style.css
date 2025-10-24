@@ -1,0 +1,160 @@
+/* General Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #ffcc99;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #663300;
+}
+
+/* Navigation */
+nav {
+    background-color: #ff9966;
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #cc6600;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 20px;
+}
+
+/* Image */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+/* Video */
+iframe {
+    display: block;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #ffcc99;
+}
+
+/* ID Selectors */
+#content-wrapper {
+    padding: 20px;
+}
+
+#baking-process {
+    background-color: #fff5e6;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Class Selectors */
+.content-box {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.step-list {
+    list-style-type: decimal;
+}
+
+.table-header {
+    font-weight: bold;
+    background-color: #ffcc99;
+}
+
+/* Combinator Selectors */
+nav a {
+    padding: 5px 10px;
+}
+
+p.highlight {
+    background-color: #ffffcc;
+    padding: 10px;
+    border-radius: 5px;
+}
+/* Image */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 5px;
+    float: left; /* Float the image to the left */
+    margin-right: 15px; /* Space between the image and text */
+}
+
+/* Clear property */
+.clear {
+    clear: both; /* Clears floating elements */
+}

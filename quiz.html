@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - How to Bake a Cake</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function displayMessage() {
+            // Get the div container with id "msg"
+            var msgDiv = document.getElementById('msg');
+            // Set the innerHTML property to display a message
+            msgDiv.innerHTML = "Thank you for submitting the quiz!";
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Quiz: How to Bake a Cake</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="lesson.html">Lesson</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="https://www.allrecipes.com" target="_blank">External Recipe Site</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section>
+            <h2>Quiz Questions</h2>
+            <form>
+                <p>1. What temperature should you preheat the oven to?</p>
+                <input type="radio" name="q1" value="a"> 300°F<br>
+                <input type="radio" name="q1" value="b"> 350°F<br>
+                <input type="radio" name="q1" value="c"> 400°F<br>
+                <br>
+                
+                <p>2. What is the purpose of baking powder in a cake?</p>
+                <input type="radio" name="q2" value="a"> To add sweetness<br>
+                <input type="radio" name="q2" value="b"> To help the cake rise<br>
+                <input type="radio" name="q2" value="c"> To add color<br>
+                <br>
+                
+                <p>3. When should you decorate the cake?</p>
+                <input type="radio" name="q3" value="a"> Immediately after baking<br>
+                <input type="radio" name="q3" value="b"> After it has cooled<br>
+                <input type="radio" name="q3" value="c"> Before putting it in the oven<br>
+                <br>
+                
+                <!-- Submit button with onclick event to trigger displayMessage function -->
+                <input type="submit" value="Submit Quiz" onclick="displayMessage(); return false;">
+            </form>
+            
+            <!-- Div to display message after clicking the submit button -->
+            <div id="msg"></div>
+        </section>
+    </main>
+</body>
+</html>
